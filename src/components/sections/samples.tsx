@@ -10,7 +10,6 @@ type SampleDemo = {
   label: string;
   title: string;
   description: string;
-  fixBranch: string;
   repoUrl: string;
   fixUrl: string;
 };
@@ -22,10 +21,9 @@ const sampleDemos: SampleDemo[] = [
     title: "Signup sample",
     description:
       "A Next.js signup flow that returns HTTP 500 because request.json() is not awaited.",
-    fixBranch: "fix/signup-missing-await",
     repoUrl: "https://github.com/Fraol-D/founder-unblock-signup-sample",
     fixUrl:
-      "https://github.com/Fraol-D/founder-unblock-signup-sample/compare/main...fix/signup-missing-await",
+      "https://github.com/Fraol-D/founder-unblock-signup-sample/pull/1",
   },
   {
     id: "payment-sample",
@@ -33,10 +31,9 @@ const sampleDemos: SampleDemo[] = [
     title: "Payment sample",
     description:
       "A Next.js checkout whose Pay button silently fails because the mock config key is misspelled.",
-    fixBranch: "fix/payment-config-key",
     repoUrl: "https://github.com/Fraol-D/founder-unblock-payment-sample",
     fixUrl:
-      "https://github.com/Fraol-D/founder-unblock-payment-sample/compare/main...fix/payment-config-key",
+      "https://github.com/Fraol-D/founder-unblock-payment-sample/pull/1",
   },
 ];
 
@@ -72,9 +69,8 @@ export function Samples() {
               </p>
               <p className="mt-4 font-mono text-xs leading-relaxed text-muted-foreground">
                 The broken state is on{" "}
-                <code className="text-foreground">main</code> and the fix is on
-                the fix branch (
-                <code className="text-foreground">{sample.fixBranch}</code>).
+                <code className="text-foreground">main</code> and the fix is in
+                an open pull request.
               </p>
               <div className="mt-auto flex flex-wrap items-center gap-2 pt-6">
                 <a
